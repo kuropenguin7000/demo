@@ -14,7 +14,7 @@ import lombok.Setter;
 import java.math.BigDecimal;
 
 @Entity
-@Table
+@Table(name = "products")
 @Builder
 @AllArgsConstructor
 @NoArgsConstructor
